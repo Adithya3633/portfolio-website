@@ -5,6 +5,7 @@ export const profile = {
   location: 'Bhimadole, Andhra Pradesh, India',
   githubUrl: 'https://github.com/Adithya3633',
   linkedinUrl: 'https://www.linkedin.com/in/adithya-vardhan-thota-126112310',
+  leetcodeUrl: 'https://leetcode.com/u/adithya3633/',
   resumeUrl: 'https://drive.google.com/file/d/1_vekwYJ3ZL-6b3nsHa5800PKbgxFxG-i/view?usp=drive_link',
 }
 
@@ -12,7 +13,7 @@ export const skills = [
   {
     title: 'Programming',
     icon: 'Code2',
-    items: ['Python', 'JavaScript (ES6+)', 'SQL', 'Java'],
+    items: ['Python', 'JavaScript (ES6+)', 'SQL'],
   },
   {
     title: 'Frontend',
@@ -76,6 +77,20 @@ export const projects = [
     screenshot: '/assets/geo-ledger-preview.png',
     liveUrl: 'https://country-state-city-management-appli-gamma.vercel.app/',
     githubUrl: 'https://github.com/Adithya3633/Country-State-City-Management-Application',
+  },
+  {
+    name: 'ChurnIQ',
+    category: 'TELECOM CHURN PREDICTION',
+    type: 'churniq',
+    description:
+      'A machine-learning app that estimates telecom customer churn risk and supports retention prioritization.',
+    highlights: [
+      'Score individual customers or rank a batch of profiles uploaded as a CSV.',
+      'Explore model signals and estimate campaign impact with adjustable assumptions.',
+    ],
+    stack: ['Python', 'scikit-learn', 'Flask', 'pandas'],
+    liveUrl: 'https://churn-predictor-tp2e.onrender.com/',
+    githubUrl: 'https://github.com/Adithya3633/churn-predictor',
   },
 ]
 

@@ -20,6 +20,7 @@ import {
   Phone,
   Send,
   Sun,
+  Trophy,
   X,
 } from 'lucide-react'
 import { certifications, education, experience, profile, projects, skills } from './data'
@@ -49,7 +50,6 @@ const skillLogoMap = {
   Python: 'python/python-original.svg',
   'JavaScript (ES6+)': 'javascript/javascript-original.svg',
   SQL: 'sqlite/sqlite-original.svg',
-  Java: 'java/java-original.svg',
   HTML5: 'html5/html5-original.svg',
   HTML: 'html5/html5-original.svg',
   CSS3: 'css3/css3-original.svg',
@@ -138,6 +138,16 @@ function SocialLinks({ compact = false }) {
           <span>LinkedIn · add URL</span>
         </span>
       )}
+      <a
+        href={profile.leetcodeUrl}
+        target="_blank"
+        rel="noreferrer"
+        aria-label="Adithya on LeetCode"
+      >
+        <Trophy size={17} aria-hidden="true" />
+        <span>LeetCode</span>
+        {!compact && <ArrowUpRight size={13} aria-hidden="true" />}
+      </a>
     </div>
   )
 }
@@ -357,6 +367,27 @@ function Skills() {
 
 function ProjectPreview({ project }) {
   const { name, screenshot } = project
+
+  if (!screenshot) {
+    return (
+      <div className="project-preview project-art-preview" aria-hidden="true">
+        <span className="project-art-kicker">MACHINE LEARNING / TELECOM</span>
+        <div className="project-art-content">
+          <div>
+            <span className="project-art-label">CHURNIQ</span>
+            <strong>Customer<br />retention intelligence</strong>
+          </div>
+          <div className="project-art-score">
+            <span>RISK SCORING</span>
+            <div className="project-art-bars">
+              <i /><i /><i /><i /><i /><i /><i /><i />
+            </div>
+          </div>
+        </div>
+        <span className="project-art-footer">PREDICT <b>·</b> PRIORITIZE <b>·</b> EXPLORE</span>
+      </div>
+    )
+  }
 
   return (
     <div className="project-preview project-screenshot-preview">
